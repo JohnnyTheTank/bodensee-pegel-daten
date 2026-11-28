@@ -10630,6 +10630,22 @@
     {
       "timestamp": "2026-11-28T16:45:00Z",
       "value_cm": 275
+    },
+    {
+      "timestamp": "2026-11-28T17:00:00Z",
+      "value_cm": 276
+    },
+    {
+      "timestamp": "2026-11-28T17:15:00Z",
+      "value_cm": 276
+    },
+    {
+      "timestamp": "2026-11-28T17:30:00Z",
+      "value_cm": 275
+    },
+    {
+      "timestamp": "2026-11-28T17:45:00Z",
+      "value_cm": 276
     }
   ]
 }
