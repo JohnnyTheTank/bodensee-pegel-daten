@@ -11270,6 +11270,22 @@
     {
       "timestamp": "2026-11-30T08:45:00Z",
       "value_cm": 273
+    },
+    {
+      "timestamp": "2026-11-30T09:00:00Z",
+      "value_cm": 273
+    },
+    {
+      "timestamp": "2026-11-30T09:15:00Z",
+      "value_cm": 273
+    },
+    {
+      "timestamp": "2026-11-30T09:30:00Z",
+      "value_cm": 273
+    },
+    {
+      "timestamp": "2026-11-30T09:45:00Z",
+      "value_cm": 273
     }
   ]
 }
