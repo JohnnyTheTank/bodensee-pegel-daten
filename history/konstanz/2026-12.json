@@ -982,6 +982,22 @@
     {
       "timestamp": "2026-12-03T13:45:00Z",
       "value_cm": 270
+    },
+    {
+      "timestamp": "2026-12-03T14:00:00Z",
+      "value_cm": 270
+    },
+    {
+      "timestamp": "2026-12-03T14:15:00Z",
+      "value_cm": 269
+    },
+    {
+      "timestamp": "2026-12-03T14:30:00Z",
+      "value_cm": 269
+    },
+    {
+      "timestamp": "2026-12-03T14:45:00Z",
+      "value_cm": 270
     }
   ]
 }
