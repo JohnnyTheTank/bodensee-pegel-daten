@@ -2022,6 +2022,22 @@
     {
       "timestamp": "2026-12-06T06:45:00Z",
       "value_cm": 271
+    },
+    {
+      "timestamp": "2026-12-06T07:00:00Z",
+      "value_cm": 271
+    },
+    {
+      "timestamp": "2026-12-06T07:15:00Z",
+      "value_cm": 271
+    },
+    {
+      "timestamp": "2026-12-06T07:30:00Z",
+      "value_cm": 271
+    },
+    {
+      "timestamp": "2026-12-06T07:45:00Z",
+      "value_cm": 271
     }
   ]
 }
