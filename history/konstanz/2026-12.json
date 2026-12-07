@@ -2358,6 +2358,22 @@
     {
       "timestamp": "2026-12-07T03:45:00Z",
       "value_cm": 270
+    },
+    {
+      "timestamp": "2026-12-07T04:00:00Z",
+      "value_cm": 270
+    },
+    {
+      "timestamp": "2026-12-07T04:15:00Z",
+      "value_cm": 270
+    },
+    {
+      "timestamp": "2026-12-07T04:30:00Z",
+      "value_cm": 270
+    },
+    {
+      "timestamp": "2026-12-07T04:45:00Z",
+      "value_cm": 270
     }
   ]
 }
